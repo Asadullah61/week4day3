@@ -1,0 +1,37 @@
+body {background-image: url(https://media.istockphoto.com/id/1492645918/photo/survey-form-concept-businessman-using-laptops-do-online-checklist-surveys-questionnaire-with.jpg?s=1024x1024&w=is&k=20&c=lmL7Yc_i0pC1-DDHd8K8njchRqpcpCj6jCJzT_GDtGU=);
+    background-repeat:no-repeat;
+    background-size:cover;
+}
+
+.container {background-color:  red;
+    background-size: contain;
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+input, button {background-color: rgb(249, 252, 249);
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #eee;
+    padding: 8px;
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-between;
+}
